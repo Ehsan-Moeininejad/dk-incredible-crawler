@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| when | 2026-11-29 00:03 Tehran · 20:33 UTC |
-| trigger | `workflow_dispatch` |
+| when | 2026-11-29 04:59 Tehran · 01:29 UTC |
+| trigger | `schedule` |
 | rows written | 0 |
 | result | failure |
-| run | [#531](https://github.com/Ehsan-Moeininejad/dk-incredible-crawler/actions/runs/46186992483) |
+| run | [#532](https://github.com/Ehsan-Moeininejad/dk-incredible-crawler/actions/runs/46211398152) |
 
 <!-- Rewritten by every run. Two jobs: a glanceable status, and a
      commit often enough that GitHub never disables the schedule
